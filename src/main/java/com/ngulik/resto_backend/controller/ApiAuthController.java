@@ -13,7 +13,6 @@ import com.ngulik.resto_backend.security.JwtUtils;
 import com.ngulik.resto_backend.service.TokenBlacklistService;
 import com.ngulik.resto_backend.service.UserService;
 import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
